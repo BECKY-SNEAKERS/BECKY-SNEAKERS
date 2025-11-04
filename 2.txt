@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Becky Sneakers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">BECKY SNEAKERS</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="products">
+    <h1>Our Products</h1>
+    <div class="products-grid">
+      <div class="product-card">
+        <img src="images/shoe1.jpg" alt="Classic White Sneakers">
+        <h3>Classic White Sneakers</h3>
+        <p>$120</p>
+      </div>
+      <div class="product-card">
+        <img src="images/shoe2.jpg" alt="Black Sport Sneakers">
+        <h3>Black Sport Sneakers</h3>
+        <p>$150</p>
+      </div>
+      <div class="product-card">
+        <img src="images/shoe1.jpg" alt="Red Casual Sneakers">
+        <h3>Red Casual Sneakers</h3>
+        <p>$130</p>
+      </div>
+      <div class="product-card">
+        <img src="images/shoe2.jpg" alt="Blue Running Sneakers">
+        <h3>Blue Running Sneakers</h3>
+        <p>$140</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Becky Sneakers. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+becky-sneakers-website/
+│
+├── index.html
+├── about.html
+├── products.html
+├── testimonials.html
+├── contact.html
+├── style.css
+├── script.js
+├── README.md
+└── images/
+    ├── shoe1.jpg
+    ├── shoe2.jpg
+    └── logo.png

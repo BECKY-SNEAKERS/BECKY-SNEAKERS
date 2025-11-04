@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Becky Sneakers | Walk With Confidence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">BECKY SNEAKERS</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Walk With Confidence</h1>
+    <p>Premium branded sneakers crafted for style and comfort.</p>
+    <a href="products.html" class="btn">Shop Now</a>
+  </section>
+
+  <section class="featured-products">
+    <h2>Featured Shoes</h2>
+    <div class="products-grid">
+      <div class="product-card">
+        <img src="images/shoe1.jpg" alt="Shoe 1">
+        <h3>Classic White Sneakers</h3>
+        <p>$120</p>
+      </div>
+      <div class="product-card">
+        <img src="images/shoe2.jpg" alt="Shoe 2">
+        <h3>Black Sport Sneakers</h3>
+        <p>$150</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Becky Sneakers. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

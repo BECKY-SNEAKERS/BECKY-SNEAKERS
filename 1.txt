@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Becky Sneakers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">BECKY SNEAKERS</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="about">
+    <h1>About Becky Sneakers</h1>
+    <p>At Becky Sneakers, we create high-quality branded sneakers designed for style, comfort, and confidence. Our mission is to empower every step you take with footwear that matches your lifestyle.</p>
+    <p>Founded in 2023, Becky Sneakers has quickly grown to become a trusted name in premium sneakers worldwide.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Becky Sneakers. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
